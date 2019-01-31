@@ -53,53 +53,65 @@ Ce module sera déployé sur le Cloud pour garantir son accessibilité.
 3. Insertion de données
 
 
-## Captation de ressources linguistiques par OCR (C)
+### Captation de ressources linguistiques par OCR (C)
 
 1. Analyser et comprendre comment fonctionne l’OCR : Un module existe https://github.com/rcln/pamparios-
 2. Captation du texte à partir de l’image de la page du livre
 3. Récupérer les fichiers textes
 
-## Traducteur ((T) optionnel)
+### Traducteur ((T) optionnel)
 
 1. L’utilisateur peut choisir le sens de la traduction (espagnol vers maya yucatèque soit maya yucatèque vers espagnol)
 2. L’utilisateur peut rédiger un texte en maya yucatèque ou en espagnol
 3. Le système traduit la phrase grâce à l’IA
 
 
-# Restriction (R)
+## Restriction (R)
 
 1. Nous ne devons pas gérer l’alignement des phrases du corpus comparable
 
-# Priorité 
+## Priorité 
 
-## Système de validation d’un corpus comparable
+### Système de validation d’un corpus comparable
 
 * **Haute priorité** : F3, F4, F5, B1
 * **Basse priorité** : F1, F2, F6
 
-## Captation de ressources linguistiques par OCR
+### Captation de ressources linguistiques par OCR
 
 * **Haute priorité** : C1, C2, C3
 
-## Traducteur
+### Traducteur
 
 * **Haute priorité** : T1, T2, T3
 
-# Equipes
+## Equipes
 
 **Chef de projet** : Heba KADDOUH
  
-## Système de validation d’un corpus comparable 
+## Répartition des tâches  
+
+### Système de validation d’un corpus comparable 
 
 * **Interface** : Heba KADDOUH & Nouha GHOURABI
 * **Traitement du corpus & gestion de la base de données** : Cylia OURTIRANE, Maroi LABIODH & Hafsa ALIK
 
 
-## Captation de ressources linguistiques par OCR
+### Captation de ressources linguistiques par OCR
 
 Chacune se documente sur Flask et essaye de comprendre le code existant.
 Suite à cela, une concertation aura lieu pour discuter des éventuelles solutions aux problèmes rencontrés.
 
+## Contraintes / Difficultés
+ 
+|Contraintes                   | Description                                                                          |
+|:----------------------------:|:------------------------------------------------------------------------------------:|
+|Coût	                       | 0 euros / faite 100% par les membres du groupe (5 membres)                           |
+|Temps	                       |3 mois                                                                                |
+|Logiciels                     |Sublime Text, Atom, phpMyAdmin                                                        |
+|Langages                      | vue.js, vuetify.js, SQL, Node.js, express.js, Flask                                  |
+|Technique                     | Compréhension d'un code déjà existant, repérer les anomalies pour les corriger       |
+|Sécurité	               | Contrôler l’accès à l’interface de validation. Seuls les chercheurs peuvent y accéder|  
 
 
 
