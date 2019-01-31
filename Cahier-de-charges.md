@@ -1,3 +1,11 @@
+# Table of contents
+1. [Contexte](#Contexte)
+2. [Objectifs](#Objectifs)
+    1. [Besoins prioritaires](#besoinsPrioritaires)
+    2. [Besoins non prioritaires](#besoinsNonPrioritaires)
+3. [Analyse des besoins](#analyseDesBesoins)
+    1. [Système de validation d’un corpus comparable](#systemeValidaton)
+    2. [](#)
 # Cahier de charges
 
 ## Contexte
@@ -16,20 +24,20 @@ Cela se décline sous trois étapes :
 
 **3. Adaptation du traducteur Wixarika au Maya Yucatèque:** traducteur Wixarika/Espagnol existant auquel on souhaite ajouter une version Maya/Espagnol avec les ressources rapatriées par OCR. 
 
-### Besoin prioritaire 
+### Besoin prioritaire <a name="besoinsPrioritaires"></a>
 
 * Développement de l'application de validation et de sa base de données
 * Développement de l’OCR
 
-### Besoin non prioritaire
+### Besoin non prioritaire <a name="besoinsNonPrioritaires"></a>
 
 Cette étape est une option dans notre projet :
 * Adaptation du traducteur Wixarika en maya
 
 
-## Analyse des besoins
+## Analyse des besoins <a name="analyseDesBesoins"></a>
 
-### Système de validation d’un corpus comparable 
+### Système de validation d’un corpus comparable <a name="systemeValidaton"></a>
 Ce module sera déployé sur le Cloud pour garantir son accessibilité. 
 
 **Front-End (F)**
