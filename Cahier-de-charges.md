@@ -91,8 +91,8 @@ Ce module sera déployé sur le Cloud pour garantir son accessibilité.
  
 ## Système de validation d’un corpus comparable 
 
-* **Interface** : Heba & Nouha
-* **Traitement du corpus & gestion de la base de données** : Cylia, Marwa &Hafsa
+* **Interface** : Heba KADDOUH & Nouha GHOURABI
+* **Traitement du corpus & gestion de la base de données** : Cylia OURTIRANE, Maroi LABIODH & Hafsa ALIK
 
 
 ## Captation de ressources linguistiques par OCR
