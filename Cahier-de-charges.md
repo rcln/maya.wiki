@@ -8,7 +8,7 @@
     2. [Captation de ressources linguistiques par OCR](#captation)
     3. [Traducteur (optionnel)](#Traducteur)
 4. [Restriction](#Restriction)
-5. [Priorité](#Priorité)
+5. [Priorités](#priorite)
     1. [Système de validation d'un corpus comparable](#systemeValidation1)
     2. [Captation de ressources linguistiques par OCR](#captationRessources1)
     3. [Traducteur (optionnel)](#traducteur1)
@@ -35,18 +35,18 @@ Cela se décline sous trois étapes :
 
 **3. Adaptation du traducteur Wixarika au Maya Yucatèque:** traducteur Wixarika/Espagnol existant auquel on souhaite ajouter une version Maya/Espagnol avec les ressources rapatriées par OCR. 
 
-### Besoin prioritaire <a name="besoinsPrioritaires"></a>
+### <a name="besoinsPrioritaires">Besoin prioritaire </a>
 
 * Développement de l'application de validation et de sa base de données
 * Développement de l’OCR
 
-### Besoin non prioritaire <a name="besoinsNonPrioritaires"></a>
+### <a name="besoinsNonPrioritaires"> Besoin non prioritaire </a>
 
 Cette étape est une option dans notre projet :
 * Adaptation du traducteur Wixarika en maya
 
 
-## Analyse des besoins <a name="analyseDesBesoins"></a>
+## <a name="analyseDesBesoins"> Analyse des besoins </a>
 
 ### Système de validation d’un corpus comparable <a name="systemeValidaton"></a>
 Ce module sera déployé sur le Cloud pour garantir son accessibilité. 
@@ -72,31 +72,31 @@ Ce module sera déployé sur le Cloud pour garantir son accessibilité.
 3. Insertion de données
 
 
-### Captation de ressources linguistiques par OCR (C)  <a name="captation"></a>
+### <a name="captation"> Captation de ressources linguistiques par OCR (C)  </a>
 
 1. Analyser et comprendre comment fonctionne l’OCR : Un module existe https://github.com/rcln/pamparios-
 2. Captation du texte à partir de l’image de la page du livre
 3. Récupérer les fichiers textes
 
-### Traducteur ((T) optionnel) <a name="traducteur1"></a>
+### <a name="traducteur1"> Traducteur ((T) optionnel) </a>
 
 1. L’utilisateur peut choisir le sens de la traduction (espagnol vers maya yucatèque soit maya yucatèque vers espagnol)
 2. L’utilisateur peut rédiger un texte en maya yucatèque ou en espagnol
 3. Le système traduit la phrase grâce à l’IA
 
 
-## Restriction (R)
+## <a name="restriction"> Restriction (R) </a>
 
 1. Nous ne devons pas gérer l’alignement des phrases du corpus comparable
 
-## Priorité 
+## <a name="priorite"> Priorité </a>
 
-### Système de validation d’un corpus comparable <a name="systemeValidaton1"></a>
+### <a name="systemeValidaton1"> Système de validation d’un corpus comparable </a>
 
 * **Haute priorité** : F3, F4, F5, B1
 * **Basse priorité** : F1, F2, F6
 
-### Captation de ressources linguistiques par OCR <a name="captationRessources1"></a>
+### <a name="captationRessources1"> Captation de ressources linguistiques par OCR </a>
 
 * **Haute priorité** : C1, C2, C3
 
@@ -108,20 +108,20 @@ Ce module sera déployé sur le Cloud pour garantir son accessibilité.
 
 **Chef de projet** : Heba KADDOUH
  
-## Répartition des tâches  <a name="repartitionTache"></a>
+## <a name="repartitionTache"> Répartition des tâches  </a>
 
-### Système de validation d’un corpus comparable <a name="systemeValidation2"></a>
+### <a name="systemeValidation2"> Système de validation d’un corpus comparable </a>
 
 * **Interface** : Heba KADDOUH & Nouha GHOURABI
 * **Traitement du corpus & gestion de la base de données** : Cylia OURTIRANE, Maroi LABIODH & Hafsa ALIK
 
 
-### Captation de ressources linguistiques par OCR <a name="captationRessources2"></a>
+### <a name="captationRessources2"> Captation de ressources linguistiques par OCR </a>
 
 Chacune se documente sur Flask et essaye de comprendre le code existant.
 Suite à cela, une concertation aura lieu pour discuter des éventuelles solutions aux problèmes rencontrés.
 
-## Contraintes / Difficultés <a name="contraintes"></a>
+## <a name="contraintes">  Contraintes / Difficultés </a>
  
 |Contraintes                   | Description                                                                          |
 |:----------------------------:|:------------------------------------------------------------------------------------:|
