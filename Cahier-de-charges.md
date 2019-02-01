@@ -5,7 +5,18 @@
     2. [Besoins non prioritaires](#besoinsNonPrioritaires)
 3. [Analyse des besoins](#analyseDesBesoins)
     1. [Système de validation d’un corpus comparable](#systemeValidaton)
-    2. [](#)
+    2. [Captation de ressources linguistiques par OCR](#captation)
+    3. [Traducteur (optionnel)](#Traducteur)
+4. [Restriction](#Restriction)
+5. [Priorité](#Priorité)
+    1. [Système de validation d'un corpus comparable](#systemeValidation1)
+    2. [Captation de ressources linguistiques par OCR](#captationRessources1)
+    3. [Traducteur (optionnel)](#traducteur1)
+6. [Equipes](#Equipes)
+7. [Répartition des Tâches](#repartitionTache)
+   1. [Système de validation d'un corpus](#systemeValidation2)
+   2. [Captation de ressources](#captationRessources2)
+8. [Contraintes / Difficultés](#contraintes)
 # Cahier de charges
 
 ## Contexte
@@ -61,13 +72,13 @@ Ce module sera déployé sur le Cloud pour garantir son accessibilité.
 3. Insertion de données
 
 
-### Captation de ressources linguistiques par OCR (C)
+### Captation de ressources linguistiques par OCR (C)  <a name="captation"></a>
 
 1. Analyser et comprendre comment fonctionne l’OCR : Un module existe https://github.com/rcln/pamparios-
 2. Captation du texte à partir de l’image de la page du livre
 3. Récupérer les fichiers textes
 
-### Traducteur ((T) optionnel)
+### Traducteur ((T) optionnel) <a name="traducteur1"></a>
 
 1. L’utilisateur peut choisir le sens de la traduction (espagnol vers maya yucatèque soit maya yucatèque vers espagnol)
 2. L’utilisateur peut rédiger un texte en maya yucatèque ou en espagnol
@@ -80,16 +91,16 @@ Ce module sera déployé sur le Cloud pour garantir son accessibilité.
 
 ## Priorité 
 
-### Système de validation d’un corpus comparable
+### Système de validation d’un corpus comparable <a name="systemeValidaton1"></a>
 
 * **Haute priorité** : F3, F4, F5, B1
 * **Basse priorité** : F1, F2, F6
 
-### Captation de ressources linguistiques par OCR
+### Captation de ressources linguistiques par OCR <a name="captationRessources1"></a>
 
 * **Haute priorité** : C1, C2, C3
 
-### Traducteur
+### Traducteur 
 
 * **Haute priorité** : T1, T2, T3
 
@@ -97,20 +108,20 @@ Ce module sera déployé sur le Cloud pour garantir son accessibilité.
 
 **Chef de projet** : Heba KADDOUH
  
-## Répartition des tâches  
+## Répartition des tâches  <a name="repartitionTache"></a>
 
-### Système de validation d’un corpus comparable 
+### Système de validation d’un corpus comparable <a name="systemeValidation2"></a>
 
 * **Interface** : Heba KADDOUH & Nouha GHOURABI
 * **Traitement du corpus & gestion de la base de données** : Cylia OURTIRANE, Maroi LABIODH & Hafsa ALIK
 
 
-### Captation de ressources linguistiques par OCR
+### Captation de ressources linguistiques par OCR <a name="captationRessources2"></a>
 
 Chacune se documente sur Flask et essaye de comprendre le code existant.
 Suite à cela, une concertation aura lieu pour discuter des éventuelles solutions aux problèmes rencontrés.
 
-## Contraintes / Difficultés
+## Contraintes / Difficultés <a name="contraintes"></a>
  
 |Contraintes                   | Description                                                                          |
 |:----------------------------:|:------------------------------------------------------------------------------------:|
