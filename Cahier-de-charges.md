@@ -130,8 +130,8 @@ Suite à cela, une concertation aura lieu pour discuter des éventuelles solutio
 |:----------------------------:|:------------------------------------------------------------------------------------:|
 |Coût	                       | 0 euros / faite 100% par les membres du groupe (5 membres)                           |
 |Temps	                       |3 mois                                                                                |
-|Logiciels                     |Sublime Text, Atom, phpMyAdmin                                                        |
-|Langages                      | vue.js, vuetify.js, SQL, Node.js, express.js, Flask                                  |
+|Logiciels                     |Sublime Text, Atom, gedit, MySQL                                                        |
+|Langages                      | vue.js, vuetify.js, SQL, Node.js, express.js, html, Flask                                  |
 |Technique                     | Difficulté de traiter et d'enregistrer ligne par ligne un corpus importé. Compréhension d'un code déjà existant, repérer les anomalies pour les corriger       |
 |Sécurité	               | Contrôler l’accès à l’interface de validation. Seuls les chercheurs peuvent y accéder|  
 
