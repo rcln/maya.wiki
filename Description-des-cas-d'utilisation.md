@@ -1,3 +1,9 @@
+##Cas d'utilisation
+
+![usecase](https://user-images.githubusercontent.com/38936332/52520233-b5829b80-2c67-11e9-9490-da803919794a.jpeg)
+
+## Description des cas d'utilisation
+
 **Use case :** S’inscrire<br/>
 **Level :** Subfonction<br/>
 **Primary actors :** chercheur<br/>
