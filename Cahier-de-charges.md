@@ -29,7 +29,7 @@ L’objectif de ce projet est de développer des ressources pour la traduction a
 
 Cela se décline sous trois étapes :
 
-**1. Développement d'une application de validation d’un corpus comparable :** cette dernière permettra aux chercheurs du LIPN d'importer/valider/corriger des corpus comparables existants dans cette langue. 
+**1. Développement d'une application de validation d’un corpus comparable :** cette dernière permettra aux chercheurs du LIPN d'importer/valider/corriger des corpus comparables existants dans cette langue, qui permettra d'alimenter notre BDD.
 
 **2. Mise en marche d’un module déjà développé (mais incomplet) d’OCR** (optical character recognition): il permettra d'exploiter des photos (prises ou importées) contenants du texte
 
@@ -59,10 +59,13 @@ Ce module sera déployé sur le Cloud pour garantir son accessibilité.
 4. Permettre aux personnes concernées de demander l'effacement de ses données personnelles de notre base
 5. Interface de validation :
    * a. L’utilisateur peut importer deux types de corpus (parallèle & simple)  
-   * b. L’utilisateur peut lancer la vérification (click sur un bouton) 
+   * b. L’utilisateur peut supprimer une ligne
    * c. L’utilisateur peut valider la ligne
    * d. L’utilisateur peut corriger les erreurs si la ligne n’est pas validée
-   * e. L’utilisateur peut enregistrer le corpus
+   * e. L’utilisateur peut enregistrer le corpus dans la BDD
+   * f. L'utilisateur peut exporter le corpus sur son disque dur
+   * g. L'utilisateur peut ajouter une ligne 
+
 6. Rajouter un pied de page avec les responsables du site et une mention légale
 
 **Back-End (B)**
