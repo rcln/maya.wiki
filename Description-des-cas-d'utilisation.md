@@ -8,8 +8,9 @@
 **Level :** Subfonction<br/>
 **Primary actors :** chercheur<br/>
 **Intention in context :** L’intention de l’utilisateur est de s’inscrire pour avoir un compte sur lequel il travaillera après.<br/>
+**Pré-condition:** Un utilisateur déjà inscrit ne peut pas se réinscrire une deuxième fois.<br/>
 **Main success senario :**<br/>
-     1. L’utilisateur remplit les champs en respectant les contraintes<br/>
+     1. L’utilisateur remplit les champs (Nom, Prénom, Mail, Mot de passe, Profession) en respectant les contraintes # ()<br/>
      2. Le système lui attribue un compte.<br/>
 **Extention:**<br/>
      1a. L’utilisateur quitte la page d’inscription<br/>
