@@ -9,9 +9,10 @@
 **Primary actors :** chercheur<br/>
 **Intention in context :** L’intention de l’utilisateur est de s’inscrire pour avoir un compte sur lequel il travaillera après.<br/>
 **Pré-condition:** Un utilisateur déjà inscrit ne peut pas se réinscrire une deuxième fois.<br/>
+**Post-condition:** l'utilisateur créer un compte avec succès.
 **Main success senario :**<br/>
-     1. L’utilisateur remplit les champs (Nom, Prénom, Mail, Mot de passe, Profession) en respectant les contraintes # ()<br/>
-     2. Le système lui attribue un compte.<br/>
+     1. L’utilisateur remplit les champs (Nom, Prénom, Mail, Mot de passe, Profession) en respectant les contraintes( Login non utilisé, le mot de passe doit contenir au moins 6 caractères; des chiffres et des lettres, l'adresse mail doit être valable)<br/>
+     2. Le système attribue un compte à l'utilisateur.<br/>
 **Extention:**<br/>
      1a. L’utilisateur quitte la page d’inscription<br/>
      1b. L’utilisateur annule son inscription<br/>
