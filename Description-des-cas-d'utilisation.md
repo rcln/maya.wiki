@@ -73,8 +73,8 @@
 **Primary actors:** Chercheur<br/>
 **Intention in contest:** L’intention de l’utilisateur est de valider la ligne une fois qu’il est sûr de sa correction.<br/>
 **Pre-condition:** L’utilisateur doit être connecté et avoir réussi à importer un corpus<br/>
-**Post-condition:** 
-Main success senario :<br/>
+**Post-condition:** <br/>
+**Main success senario :**<br/>
      1. L'utilisateur clique sur le checkbox "validate".<br/>
      2. Le système affiche le signe de validation devant la ligne.<br/>
      
