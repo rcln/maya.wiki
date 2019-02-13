@@ -42,13 +42,13 @@
 **Primary actors:** Chercheur<br/>
 **Intention in context:** L’intention  de l’utilisateur est d’importer un corpus pour le corriger et le valider  <br/>
 **Pre-condition:** L’utilisateur doit être connecté<br/>
-**Pre-condition:**Le corpus est importé sur l'interface de validation.<br/>
+**Post-condition:** Le corpus est importé sur l'interface de validation.<br/>
 **Main success senario:** <br/>
-     1. L’utilisateur importe avec succès le corpus<br/>
-     2. Le système affiche le corpus <br/>       
-**Extention:**<br/>
-     1.a. Le format du corpus n’est pas supporté par le système<br/>
-     2.a. Le système n’affiche pas le corpus <br/>
+     1. L’utilisateur importe avec succès le corpus.<br/>
+     2. Le système affiche le corpus.      
+**Extention:** <br/>
+     1a. Le format du corpus n’est pas supporté par le système<br/>
+     2a. Le système n’affiche pas le corpus <br/>
 
 
 
