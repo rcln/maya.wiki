@@ -15,7 +15,6 @@
 # <a name="Methodes"> Méthode </a>
 
 
-* Basée sur la méthode AGILE
 * Développement collaboratif
 * Un livrable à la fin de chaque itération
 
