@@ -38,11 +38,12 @@ Cela se décline sous trois étapes :
 ### <a name="besoinsPrioritaires">Besoin prioritaire </a>
 
 * Développement de l'application de validation et de sa base de données
-* Développement de l’OCR
 
 ### <a name="besoinsNonPrioritaires"> Besoin non prioritaire </a>
 
-Cette étape est une option dans notre projet :
+Ces étapes sont des options dans notre projet :
+
+* Développement de l’OCR
 * Adaptation du traducteur Wixarika en maya
 
 
