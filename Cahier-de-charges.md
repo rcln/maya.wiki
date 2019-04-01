@@ -75,7 +75,7 @@ Ce module sera déployé sur le Cloud pour garantir son accessibilité.
 3. Insertion de données
 
 
-### <a name="captation"> Captation de ressources linguistiques par OCR (C)  </a>
+### <a name="captation"> Captation de ressources linguistiques par OCR ((C) optionnel)  </a>
 
 1. Analyser et comprendre comment fonctionne l’OCR : Un module existe https://github.com/rcln/pamparios-
 2. Captation du texte à partir de l’image de la page du livre
