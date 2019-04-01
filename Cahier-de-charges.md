@@ -55,10 +55,9 @@ Ce module sera déployé sur le Cloud pour garantir son accessibilité.
 **Front-End (F)**
 
 1. Page d'accueil: description de l'application.
-2. Interface multi-langue (espagnol, anglais)
-3. Page d'authentification : permet l'accès à l'interface de validation
-4. Permettre aux personnes concernées de demander l'effacement de ses données personnelles de notre base
-5. Interface de validation :
+2. Page d'authentification : permet l'accès à l'interface de validation
+3. Permettre aux personnes concernées de demander l'effacement de ses données personnelles de notre base
+4. Interface de validation :
    * a. L’utilisateur peut importer deux types de corpus (parallèle & simple)  
    * b. L’utilisateur peut supprimer une ligne
    * c. L’utilisateur peut valider la ligne
@@ -97,8 +96,8 @@ Ce module sera déployé sur le Cloud pour garantir son accessibilité.
 
 ### <a name="cylia"> Système de validation d’un corpus comparable</a>
 
-* **Haute priorité** : F3, F4, F5, B1
-* **Basse priorité** : F1, F2, F6
+* **Haute priorité** : F2, F3, F4, B1
+* **Basse priorité** : F1, F6
 
 ### <a name="captationRessourcesA"> Captation de ressources linguistiques par OCR </a>
 
