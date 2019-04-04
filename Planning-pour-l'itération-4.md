@@ -10,7 +10,7 @@
 # <a name="Livrabledelequipefrontend"> Livrable de l'équipe front-end </a>
 
 
-* Interface plus interactive: Possibilité de cliquer, possibilité de d'importer un texte...
+* Interface plus interactive: Possibilité de cliquer, possibilité d'importer un texte...
 
 
  
